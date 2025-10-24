@@ -1,0 +1,5 @@
+{
+  "name": "CalculaLaje Pro",
+  "description": "A highly accurate concrete volume calculator for waffle slabs and beams. It is modular, allowing users to calculate for the slab, beams, or both, and provides results for both ready-mix concrete and on-site mixing.",
+  "requestFramePermissions": []
+}
